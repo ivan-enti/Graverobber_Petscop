@@ -3517,22 +3517,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
-  - eventID: 1
-    callback:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1343595204}
-          m_TargetAssemblyTypeName: P1_UI, Assembly-CSharp
-          m_MethodName: UnselectButton
-          m_Mode: 3
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 3
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
 --- !u!114 &901799485
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4044,22 +4028,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
-  - eventID: 1
-    callback:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1343595204}
-          m_TargetAssemblyTypeName: P1_UI, Assembly-CSharp
-          m_MethodName: UnselectButton
-          m_Mode: 3
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
 --- !u!114 &1056512988
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4562,22 +4530,6 @@ MonoBehaviour:
         - m_Target: {fileID: 1343595204}
           m_TargetAssemblyTypeName: P1_UI, Assembly-CSharp
           m_MethodName: SelectButton
-          m_Mode: 3
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 1
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - eventID: 1
-    callback:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1343595204}
-          m_TargetAssemblyTypeName: P1_UI, Assembly-CSharp
-          m_MethodName: UnselectButton
           m_Mode: 3
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
@@ -5368,22 +5320,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
-  - eventID: 1
-    callback:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1343595204}
-          m_TargetAssemblyTypeName: P1_UI, Assembly-CSharp
-          m_MethodName: UnselectButton
-          m_Mode: 3
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 2
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
 --- !u!114 &1318469519
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5767,12 +5703,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::P1_UI
   unselected_color: {r: 1, g: 1, b: 1, a: 1}
   selected_color: {r: 0, g: 1, b: 0, a: 1}
-  button_texts:
-  - {fileID: 1780277263}
-  - {fileID: 544963285}
-  - {fileID: 1816211006}
-  - {fileID: 492104947}
-  - {fileID: 243814368}
+  button_list:
+  - button: {fileID: 1056512988}
+    textMesh: {fileID: 1780277263}
+  - button: {fileID: 1124580035}
+    textMesh: {fileID: 544963285}
+  - button: {fileID: 1318469519}
+    textMesh: {fileID: 1816211006}
+  - button: {fileID: 901799485}
+    textMesh: {fileID: 492104947}
+  - button: {fileID: 2117501801}
+    textMesh: {fileID: 243814368}
 --- !u!224 &1343595205
 RectTransform:
   m_ObjectHideFlags: 0
@@ -8134,6 +8075,50 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1977741639}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &2041795272
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2041795274}
+  - component: {fileID: 2041795273}
+  m_Layer: 0
+  m_Name: GameController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2041795273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2041795272}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d9ec0828ef126546b165d590780bf30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameController
+--- !u!4 &2041795274
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2041795272}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.26974, y: -2.5, z: 5.4072}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2043391509
 GameObject:
   m_ObjectHideFlags: 0
@@ -8602,22 +8587,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
-  - eventID: 1
-    callback:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1343595204}
-          m_TargetAssemblyTypeName: P1_UI, Assembly-CSharp
-          m_MethodName: UnselectButton
-          m_Mode: 3
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 4
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
 --- !u!114 &2117501801
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8842,6 +8811,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameBoard
       objectReference: {fileID: 0}
+    - target: {fileID: 6384946981204774083, guid: 2486c5f741b3cae41954de2d8dd2c391, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8976,7 +8949,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 8641673935659042440, guid: 2fddf58496310544da6763a7d2ef8d90, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2
+      value: 1.99
       objectReference: {fileID: 0}
     - target: {fileID: 8641673935659042440, guid: 2fddf58496310544da6763a7d2ef8d90, type: 3}
       propertyPath: m_LocalPosition.y
@@ -9037,7 +9010,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6477554300463686857, guid: 4cef2be40ffe8f3438262d0744455708, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.991
+      value: -2.06
       objectReference: {fileID: 0}
     - target: {fileID: 6477554300463686857, guid: 4cef2be40ffe8f3438262d0744455708, type: 3}
       propertyPath: m_LocalPosition.y
@@ -9045,7 +9018,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6477554300463686857, guid: 4cef2be40ffe8f3438262d0744455708, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -8.1050005
+      value: -8.12
       objectReference: {fileID: 0}
     - target: {fileID: 6477554300463686857, guid: 4cef2be40ffe8f3438262d0744455708, type: 3}
       propertyPath: m_LocalRotation.w
@@ -9097,3 +9070,4 @@ SceneRoots:
   - {fileID: 2795416110050350843}
   - {fileID: 811408048}
   - {fileID: 536339018}
+  - {fileID: 2041795274}
