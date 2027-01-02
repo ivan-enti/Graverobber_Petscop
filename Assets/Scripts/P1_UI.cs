@@ -36,6 +36,11 @@ public class P1_UI : MonoBehaviour
         {
             can_move = true;
         }
+
+        if (input.Player.Jump.WasPressedThisFrame() && CheckButtonAvalible(current_index))
+        {
+            button_list[current_index].button.onClick.Invoke();
+        }
     }
     private void MoveP1(Vector2 move)
     {
@@ -78,6 +83,7 @@ public class P1_UI : MonoBehaviour
         }
         return false;
     }
+
     public void SelectButton(int index)
     {
         if (current_index == index) { return; }
@@ -92,5 +98,9 @@ public class P1_UI : MonoBehaviour
     {
         button_list[index].textMesh.color = unselected_color;
         button_list[index].textMesh.text = button_list[index].textMesh.text.Substring(1);
+    }
+    public void Test(string show_text)
+    {
+        Debug.Log(show_text);
     }
 }

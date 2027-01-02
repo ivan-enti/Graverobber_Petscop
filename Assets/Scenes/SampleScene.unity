@@ -3560,7 +3560,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 901799486}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1343595204}
+        m_TargetAssemblyTypeName: P1_UI, Assembly-CSharp
+        m_MethodName: Test
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: RECORD
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &901799486
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4071,7 +4083,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1056512989}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1343595204}
+        m_TargetAssemblyTypeName: P1_UI, Assembly-CSharp
+        m_MethodName: Test
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: MOVE
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1056512989
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4582,7 +4606,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1124580036}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1343595204}
+        m_TargetAssemblyTypeName: P1_UI, Assembly-CSharp
+        m_MethodName: Test
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: DIG
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1124580036
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5363,7 +5399,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1318469520}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1343595204}
+        m_TargetAssemblyTypeName: P1_UI, Assembly-CSharp
+        m_MethodName: Test
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: CONTINUE
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1318469520
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8630,7 +8678,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2117501802}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1343595204}
+        m_TargetAssemblyTypeName: P1_UI, Assembly-CSharp
+        m_MethodName: Test
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: EXIT
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2117501802
 MonoBehaviour:
   m_ObjectHideFlags: 0
